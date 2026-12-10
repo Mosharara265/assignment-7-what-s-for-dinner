@@ -1,0 +1,114 @@
+body{
+ font-family: "Open Sans", sans-serif;
+}
+:root{
+    --main-color:#FF5800
+}
+.main-color{
+    color: var(--main-color);
+}
+.bg-main{
+    background-color: var(--main-color);
+}
+.linear-gradient{
+    background: linear-gradient(135deg, #FF6A00 0%, #FF4828 55%, #FF2E44 100%);
+}
+.scroll-1 {
+    height: 338px; 
+    overflow-y: auto;
+    scrollbar-color: rgba(255, 106, 0, 0.45) transparent;
+    scrollbar-width: thin;
+    padding-right: 8px;
+}
+.nutrition-grid {
+    align-content: flex-start;
+}
+.scroll-2 {
+    max-height: 808px; 
+    overflow-y: auto;
+    scrollbar-color: rgba(255, 106, 0, 0.45) transparent;
+    scrollbar-width: thin;
+    padding-right: 8px;
+}
+
+/*---*/
+.brand-badge{
+   width: 50px;
+    height: 50px;
+}
+.avatar-img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border: 2px solid var(--main-color);
+}
+.navbar-collapse .navbar-nav li a:hover i{
+    color: var(--main-color);
+}
+@media (max-width: 991px) {
+    .navbar-collapse {
+        border-top: 1px solid #fff3cd;
+        margin-top: 8px;
+        padding-top: 8px;
+    }
+}
+/*----*/
+.recipe-img {
+    min-height: 320px;
+}
+.top{
+    top: 5%;
+    left: 5%;
+}
+.bottom{
+    bottom: 5%;
+    left: 50%;
+    transform: translate(-50%);
+    width:  90%;
+}
+.icon{
+    background-color:#FFD6A7;
+}
+.icon:hover{
+    background-color:rgb(241, 193, 137);
+}
+.time{
+    border-left: 4px solid #dc2626;
+}
+.nav-tabs {
+  --bs-nav-tabs-border-width: 0;
+  --bs-nav-tabs-link-hover-border-color: transparent;
+  --bs-nav-tabs-link-active-border-color: transparent;
+  --bs-nav-link-hover-border-color: transparent;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 14px;
+}
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-link.active:focus{
+  color:var(--main-color) !important;
+  background-color:transparent !important;
+  border-bottom: 2px solid var(--main-color) !important;
+}
+.nutrition-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+}
+.Chef-card {
+    background-color: #fdf8ee;
+    border-left: 4px solid #f59e0b;
+}
+.try-wrap{
+    border-top: 1px solid #e5e7eb;
+}
+.btn-try-recipe {
+    transition: transform 0.2s ease, background 0.2s ease; 
+}
+
+.btn-try-recipe:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #de5c00 0%, #FF2E44 55%,#c71e01  100%);
+}
+#home-tab-pane .rounded-circle {
+    flex-shrink: 0;
+}
